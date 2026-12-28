@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Adjective or adverb?</title>
+<meta name="claude:search" content="A grammar page on the difference between adjectives and adverbs. Read six short rules with example sentences, answer concept-checking questions, then do varied exercises: correcting mistakes, odd one out, sorting, word order, gap fills, dictation, speaking tasks and extra practice. Similar to an interactive grammar workbook.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Lora:ital,wght@0,400;0,600;1,400&display=swap">
+<style>
+/* Layout: sticky stage menu on the left, one lesson stage on the right; warm paper ground, indigo header, terracotta / teal / violet for word types */
+:root{--ink:#2b2d42;--muted:#6b6a7c;--paper:#f7f2ea;--line:#e3d9c9;--accent:#d9a35a;--good:#1f7a5a;--bad:#b3362f;--card:#fffdf9;--soft:#f0e8db;--sel:#f8e9cf;--on:#fffdf9;--hdr:#2f3350;--hdrt:#f7f2ea;--hl:#b4532a;--hl2:#1f6f8b;--hl3:#6a4c93;--tw:#c2185b;--hf:Lora,Georgia,serif;--bf:"Source Sans 3",system-ui,sans-serif}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--ink:#efe9df;--muted:#b3aabb;--paper:#1b1a22;--line:#36323f;--good:#6fd4a0;--bad:#f09088;--card:#25232d;--soft:#2d2a37;--sel:#3d3324;--on:#1b1a22;--hdr:#2c2a40;--hdrt:#efe9df;--hl:#f0a37c;--hl2:#7cc4dc;--hl3:#c4a8ee;--tw:#ff8fb8;color-scheme:dark}}
+:root[data-theme=dark]{--ink:#efe9df;--muted:#b3aabb;--paper:#1b1a22;--line:#36323f;--good:#6fd4a0;--bad:#f09088;--card:#25232d;--soft:#2d2a37;--sel:#3d3324;--on:#1b1a22;--hdr:#2c2a40;--hdrt:#efe9df;--hl:#f0a37c;--hl2:#7cc4dc;--hl3:#c4a8ee;--tw:#ff8fb8;color-scheme:dark}
+html{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 var(--bf)}
+main{max-width:1180px;margin:auto;padding-block:28px 40px;padding-left:max(24px,env(safe-area-inset-left,0px));padding-right:max(24px,env(safe-area-inset-right,0px));display:grid;grid-template-columns:230px minmax(0,1fr);gap:28px;align-items:start}
+header{grid-column:1/-1;background:var(--hdr);color:var(--hdrt);border-radius:10px;padding:36px 40px;border-bottom:5px solid var(--accent)}
+.eyebrow{display:inline-block;background:var(--accent);color:#2b1f3a;border-radius:4px;padding:3px 12px;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+h1{font:600 clamp(32px,5vw,50px)/1.1 var(--hf);margin:16px 0 10px;text-wrap:balance}h1 em{font-weight:400;color:var(--accent)}p{margin:10px 0}.intro{opacity:.85;max-width:640px;margin:0}
+nav{display:flex;flex-direction:column;gap:8px;position:sticky;top:calc(16px + env(safe-area-inset-top,0px))}
+nav button{text-align:left;border-radius:8px;padding:12px 16px;font-weight:600}nav button.active{background:var(--accent);border-color:var(--accent);color:#2b2d42}
+button,textarea,select,input[type=text]{font:inherit}button{border:1.5px solid var(--line);background:var(--card);color:var(--ink);border-radius:8px;padding:10px 20px;cursor:pointer}button:hover{border-color:var(--ink)}:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.panel{grid-column:2;grid-row:2;min-width:0}.panel[hidden]{display:none}.sectionhead{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-top:28px;padding-bottom:8px;border-bottom:2px solid var(--ink)}.panel>.sectionhead:first-child{margin-top:0}
+h2{font:600 28px var(--hf);margin:8px 0;text-wrap:balance}h3{margin:0 0 12px;font-size:13px;text-transform:uppercase;letter-spacing:.1em;color:var(--muted)}.badge{background:var(--soft);border:1.5px solid var(--ink);padding:3px 12px;border-radius:6px;font-size:14px;font-weight:600}
+.help{font-size:14px;color:var(--muted)}.actions{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0;align-items:center}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:18px 0}.wc{background:var(--card);border:1.5px solid var(--line);border-top:5px solid var(--c);border-radius:10px;padding:18px 20px;min-width:0}.wc h3{color:var(--c);margin:0 0 4px;font-size:15px}.wc .def{font:600 19px/1.35 var(--hf);margin:0 0 10px}.wc ul{margin:8px 0 0;padding-left:20px}.wc li{margin:3px 0}
+.a{--c:var(--hl2)}.v{--c:var(--hl3)}.b{--c:var(--hl)}.hn{color:var(--hl);font-weight:700}.ha{color:var(--hl2);font-weight:700}.hv{color:var(--hl3);font-weight:700}.xm{color:var(--hl3);font-weight:700}.xp{color:var(--hl2);font-weight:700}.xt{color:var(--hl);font-weight:700}
+.rules{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:12px 0}.rules>div{background:var(--soft);border-radius:10px;padding:14px 18px;min-width:0}.rules .eg{display:block;font-size:18px;margin:4px 0}.rules .no{display:block;font-size:15px;color:var(--muted)}
+.rule{margin-top:34px}.look{border-left:4px solid var(--accent);background:var(--soft);border-radius:4px 10px 10px 4px;padding:10px 16px;font-size:16px}
+.tablewrap{overflow-x:auto;margin:12px 0}table{width:100%;border-collapse:collapse;background:var(--card);border-radius:10px;overflow:hidden;font-size:16px}th,td{padding:8px 14px;border-bottom:1px solid var(--line);text-align:left}th{background:var(--soft);font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);white-space:nowrap}
+.ccq{background:var(--soft);border-radius:10px;padding:14px 18px 6px;margin:16px 0}.ccq h3{color:var(--hl);margin-bottom:4px}.ccq .question{background:var(--card);padding:12px 18px;margin:10px 0}.ccq .q{font-size:18px;margin-bottom:8px}
+.question{border:1.5px solid var(--line);border-left:5px solid var(--accent);border-radius:4px 10px 10px 4px;background:var(--card);padding:18px 22px;margin:14px 0}.q{font:600 20px/1.5 var(--hf);margin:0 0 12px}.options{display:flex;flex-wrap:wrap;gap:10px}
+.option{padding:9px 18px;border:1.5px solid var(--line);border-radius:8px;background:var(--paper);cursor:pointer}.option:hover{border-color:var(--ink)}.option.good{border:2px solid var(--good);background:var(--sel)}.option.bad{border:2px solid var(--bad)}
+.why{font-size:15px;margin-top:10px;min-height:22px}.score{font-weight:700;font-size:18px}
+.bank{display:flex;gap:10px;flex-wrap:wrap;background:var(--hdr);border-radius:10px;padding:16px;margin:14px 0}.bank span{background:var(--hdrt);color:#2b2d42;border-radius:6px;padding:4px 14px;font-weight:700}
+.email{background:var(--card);border:1.5px solid var(--line);border-radius:10px;padding:22px 26px;font-size:19px;line-height:2.1}
+select,input[type=text]{padding:4px 10px;border:1.5px solid var(--muted);border-radius:8px;background:var(--card);color:var(--ink);max-width:100%}select.good,input.good{border:2px solid var(--good)}select.bad,input.bad{border:2px solid var(--bad)}
+.row{display:grid;grid-template-columns:minmax(0,1fr) 180px minmax(0,1.4fr);gap:10px;align-items:center;margin:8px 0;padding:10px 14px;background:var(--soft);border-radius:12px}
+.frames{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:16px 0}.frames>div{background:var(--card);border:1.5px solid var(--line);border-radius:10px;padding:18px 22px;min-width:0}.frames h3{margin-bottom:8px}.frames p{margin:6px 0;font-size:18px}
+.blank{display:inline-block;width:5em;border-bottom:2px solid var(--ink);margin:0 3px}
+.check label{display:block;padding:8px 14px;background:var(--soft);border-radius:8px;margin:6px 0}.check input{accent-color:var(--ink);width:18px;height:18px;margin-right:8px;vertical-align:-3px}
+textarea{width:100%;min-height:170px;border:1.5px solid var(--line);border-radius:14px;padding:14px;color:var(--ink);background:var(--card)}
+footer{grid-column:1/-1;padding-top:18px;border-top:1.5px solid var(--line);font-size:13px;color:var(--muted)}
+.rr{padding:12px 16px;background:var(--soft);border-radius:10px;margin:8px 0}.rr .ex{display:block;font-size:15px;color:var(--muted);min-height:22px}
+.zones{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:14px 0}.zone{background:var(--card);border:1.5px solid var(--line);border-top:5px solid var(--c);border-radius:10px;padding:12px 14px;min-height:150px;cursor:pointer}.zone h3{color:var(--c);margin:0 0 8px}.tray,.ans{display:flex;flex-wrap:wrap;gap:8px;min-height:44px}.tray{background:var(--hdr);border-radius:10px;padding:12px;margin:14px 0}
+.chip{padding:6px 14px;border-radius:6px;background:var(--hdrt);color:#2b2d42;font-weight:700;border:2px solid transparent}.zone .chip,.ans .chip,.sent .chip{background:var(--soft);color:var(--ink);border-color:var(--line)}.chip.sel,.zone .chip.sel,.sent .chip.sel{border-color:var(--accent);background:var(--sel);color:var(--ink)}.zone .chip.good,.ans .chip.good,.chip.good{border-color:var(--good)}.zone .chip.bad,.chip.bad{border-color:var(--bad)}
+.ans{border-bottom:2px solid var(--ink);padding-bottom:8px;margin-bottom:10px}.ans.good{border-color:var(--good)}.ans.bad{border-color:var(--bad)}
+details.t{margin-top:22px;background:var(--card);border:1.5px solid var(--line);border-radius:10px;padding:6px 22px}details.t summary{cursor:pointer;font:600 20px var(--hf);padding:10px 0}
+.topics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:14px 0}.topic{text-align:left;font-weight:600;border-radius:8px}.topic.selected{background:var(--sel);border-color:var(--accent)}.timer{font:600 30px var(--hf);font-variant-numeric:tabular-nums}.tc{background:var(--soft);border-radius:10px;padding:16px 20px;margin:10px 0}.tc h3{margin:0 0 4px;color:var(--ink);text-transform:none;font:600 20px var(--hf);letter-spacing:0}
+.tw{color:var(--tw);font-weight:700}
+.advcard{background:var(--hdr);color:var(--hdrt);border-radius:10px;padding:22px 26px;margin:14px 0}.advcard .big{font:600 34px var(--hf);color:var(--accent);margin:0}.advcard p{margin:6px 0}
+.tick label{display:block;padding:10px 14px;background:var(--soft);border-radius:8px;margin:8px 0;border:2px solid transparent}.tick label.good{border-color:var(--good)}.tick label.bad{border-color:var(--bad)}.tick input{accent-color:var(--ink);width:18px;height:18px;margin-right:10px;vertical-align:-3px}.hlw{background:var(--sel);border-bottom:2px solid var(--accent);border-radius:3px;padding:0 3px}.tick .ex{display:block;font-size:14px;color:var(--muted);margin:4px 0 0 28px;min-height:0}
+@media(max-width:860px){main{grid-template-columns:minmax(0,1fr);padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}header{padding:28px 24px}nav{flex-direction:row;overflow-x:auto;position:static}nav button{white-space:nowrap}.panel{grid-column:1}}
+@media(max-width:700px){.cards,.rules,.frames,.zones,.topics{grid-template-columns:minmax(0,1fr)}.row{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head><body>
+<main>
+<header><div class="eyebrow">Grammar</div><h1>Adjective <em>or</em> adverb?</h1><p class="intro">Learn how to choose between adjectives and adverbs, how to form adverbs, and where to place them in a sentence. Check your understanding, then practise with interactive exercises and speaking tasks.</p></header>
+<nav aria-label="Lesson stages"><button class="active" data-tab="ref">01 · Language reference</button><button data-tab="prac">02 · Practice</button><button data-tab="speak">03 · Speaking</button><button data-tab="home">04 · Extra practice</button></nav>
+
+<section class="panel" id="ref"><div class="sectionhead"><h2>Language focus</h2><span class="badge">6 rules</span></div>
+<div class="cards">
+<div class="wc a"><h3>Adjective</h3><p class="def">Describes a person, place or thing, or tells us what someone or something is like.</p><ul><li>a <span class="ha">reliable</span> system</li><li>The results are <span class="ha">impressive</span>.</li><li>She seems <span class="ha">anxious</span>.</li></ul></div>
+<div class="wc v"><h3>Adverb</h3><p class="def">Gives us more information about a verb, an adjective, another adverb or sometimes a whole sentence. It can tell us how, when, where or how often something happens, or how much.</p><ul><li>He answered <span class="hv">calmly</span>. (modifies a verb)</li><li>She speaks <span class="hv">very</span> clearly. (modifies an adverb)</li><li>It is <span class="hv">extremely</span> useful. (modifies an adjective)</li><li><span class="hv">Fortunately</span>, nobody was hurt. (modifies the whole sentence)</li></ul></div></div>
+
+<div class="rule"><div class="sectionhead"><h2>1 · After linking verbs</h2><span class="badge">adjective</span></div>
+<p>Before a noun we use an <span class="ha">adjective</span>: <i>a reliable system</i>. Adjectives also follow the verbs <b>be, look, smell, sound, feel, taste, seem, appear, become, get, stay</b> and similar verbs. When these verbs act as linking verbs, we use an adjective after them. The adjective describes the subject, not the action.</p>
+<div class="rules">
+<div><b>Describing what something is like</b><span class="eg">The soup <b>smells</b> <span class="ha">delicious</span>.</span><span class="eg">Your plan <b>sounds</b> <span class="ha">sensible</span>.</span><span class="no">✗ The soup smells deliciously. → The soup smells delicious.</span></div>
+<div><b>Describing a change or a state</b><span class="eg">The room <b>got</b> <span class="ha">cold</span>.</span><span class="eg">She <b>stayed</b> <span class="ha">calm</span>.</span><span class="no">✗ She stayed calmly. → She stayed calm.</span></div></div>
+<p class="look"><b>Look closer.</b> Some of these verbs can also be real actions. Then they take an adverb: <i>She <b>tasted</b> the soup <span class="hv">carefully</span>.</i> Ask yourself: does the word describe what the subject is like, or does it describe how someone performs an action?</p>
+<div class="ccq" id="cc1"></div></div>
+
+<div class="rule"><div class="sectionhead"><h2>2 · Forming adverbs</h2><span class="badge">spelling</span></div>
+<p>We usually form an adverb by adding <b>-ly</b> to the adjective. Watch the endings.</p>
+<div class="tablewrap"><table><tr><th>Adjective ends in</th><th>What happens</th><th>Examples</th></tr>
+<tr><td>most adjectives</td><td>add <b>-ly</b></td><td>slow → slowly · sudden → suddenly · polite → politely</td></tr>
+<tr><td><b>-le</b></td><td>drop the final -e and add <b>-y</b></td><td>gentle → gently · simple → simply · reliable → reliably</td></tr>
+<tr><td>consonant + <b>y</b></td><td>drop the -y and add <b>-ily</b></td><td>noisy → noisily · lucky → luckily · steady → steadily</td></tr>
+<tr><td><b>-l</b></td><td>add <b>-ly</b>. The adverb has two l’s at the end</td><td>beautiful → beautifully · real → really · accidental → accidentally</td></tr>
+<tr><td><b>-ic</b></td><td>usually add <b>-ally</b></td><td>automatic → automatically · basic → basically · dramatic → dramatically<br><i>But:</i> public → publicly</td></tr></table></div>
+<div class="ccq" id="cc2"></div></div>
+
+<div class="rule"><div class="sectionhead"><h2>3 · Irregular and unchanged adverbs</h2><span class="badge">good → well</span></div>
+<p>Some adverbs are irregular. Others have exactly the same form as the adjective.</p>
+<div class="tablewrap"><table><tr><th>Adjective</th><th>Adverb</th><th>Example</th></tr>
+<tr><td>good</td><td><b>well</b></td><td>The film was good. The actors performed well.</td></tr>
+<tr><td>fast</td><td><b>fast</b></td><td>He is a fast typist. He types fast.</td></tr>
+<tr><td>hard</td><td><b>hard</b></td><td>It was a hard exam. We studied hard.</td></tr>
+<tr><td>early</td><td><b>early</b></td><td>It was an early flight. The flight left early.</td></tr>
+<tr><td>late</td><td><b>late</b></td><td>It was a late train. The train arrived late.</td></tr></table></div>
+<p class="look"><b>Look closer.</b> <i>Well</i> can also be an adjective meaning healthy: <i>I don’t feel well today. She’s been ill, but she’s well again now.</i></p><p class="look">Not every word ending in <b>-ly</b> is an adverb. <i>Friendly, lovely, lonely</i> and <i>likely</i> are adjectives. To describe an action, we can use expressions such as “in a friendly way” or “in a lovely way”: <i>She smiled <b>in a friendly way</b>.</i></p>
+<div class="ccq" id="cc3"></div></div>
+
+<div class="rule"><div class="sectionhead"><h2>4 · Pairs with different meanings</h2><span class="badge">5 pairs</span></div>
+<p>Some adjectives have two related adverb forms with different meanings. Be careful: adding <b>-ly</b> can change the meaning of the word.</p>
+<div class="rules">
+<div><b>hard / hardly</b><span class="eg">They trained <span class="hv">hard</span> for the race.</span><span class="no">hard = with effort</span><span class="eg">I can <span class="hv">hardly</span> hear the speaker. (I can hear very little.)</span><span class="no">hardly = almost not; scarcely</span></div>
+<div><b>near / nearly</b><span class="eg">Don't stand too <span class="hv">near</span> the edge of the platform.</span><span class="no">near = close</span><span class="eg">The tank is <span class="hv">nearly</span> empty.</span><span class="no">nearly = almost</span></div>
+<div><b>late / lately</b><span class="eg">The post arrived <span class="hv">late</span>.</span><span class="no">late = not on time</span><span class="eg">Have you been sleeping well <span class="hv">lately</span>?</span><span class="eg">I’ve been very busy <span class="hv">lately</span>.</span><span class="no">lately = recently</span></div>
+<div><b>high / highly</b><span class="eg">The drone flew <span class="hv">high</span> above the field.</span><span class="no">high = at a high level</span><span class="eg">This course is <span class="hv">highly</span> recommended.</span><span class="no">highly = very; to a great degree (highly successful, highly unlikely)</span></div>
+<div><b>free / freely</b><span class="eg">You can enter the museum <span class="hv">free</span> on Sundays.</span><span class="eg">Children under five can travel <span class="hv">free</span>.</span><span class="no">free = without having to pay</span><span class="eg">Ideas flow <span class="hv">freely</span> in our meetings.</span><span class="eg">Employees are encouraged to speak <span class="hv">freely</span> during meetings.</span><span class="no">freely = without restrictions or control</span></div></div>
+<div class="ccq" id="cc4"></div></div>
+
+<div class="rule"><div class="sectionhead"><h2>5 · Order of fact adjectives</h2><span class="badge">size → material</span></div>
+<p>When we use several fact adjectives before a noun, they generally follow this order. We don’t usually need more than two or three adjectives in everyday speech. Opinion adjectives (<i>lovely, awful</i>) go before fact adjectives: <i>a beautiful old Italian house</i>.</p>
+<div class="tablewrap"><table><tr><th></th><th>Size</th><th>Age</th><th>Shape</th><th>Colour</th><th>Origin</th><th>Material</th><th>Noun</th></tr>
+<tr><td>a</td><td>large</td><td>new</td><td>rectangular</td><td>white</td><td>Turkish</td><td>cotton</td><td><span class="hn">towel</span></td></tr>
+<tr><td>a</td><td>tiny</td><td>old</td><td>oval</td><td>green</td><td>Venetian</td><td>glass</td><td><span class="hn">bottle</span></td></tr></table></div>
+<p class="look"><b>Look closer.</b> The table shows the most common categories, not every one. The full order is: opinion → size → age → shape → colour → origin → material → purpose → noun, as in <i>a beautiful small old round Italian wooden dining table</i>. Long strings like this are rare in real life.</p><div class="ccq" id="cc5"></div></div>
+
+<div class="rule"><div class="sectionhead"><h2>6 · Order of adverbs</h2><span class="badge">manner · place · time</span></div>
+<p>When a sentence includes information about how, where and when something happens, the usual order is <b>manner – place – time</b>. However, word order can vary depending on what we want to emphasise.</p>
+<div class="rules">
+<div><b>Most verbs: manner – place – time</b><span class="eg">She spoke <span class="xm">confidently</span> <span class="xp">in the meeting room</span> <span class="xt">yesterday</span>.</span><span class="eg">He waited <span class="xm">patiently</span> <span class="xp">outside the office</span> <span class="xt">all morning</span>.</span></div>
+<div><b>Many verbs of movement (go, come, leave, drive): place – manner – time</b><span class="no">We often put the destination or place before the means of travel or manner.</span><span class="eg">We drove <span class="xp">home</span> <span class="xm">slowly</span> <span class="xt">yesterday</span>.</span><span class="eg">They went <span class="xp">to the airport</span> <span class="xm">by bus</span> <span class="xt">this morning</span>.</span></div></div>
+<p class="look"><b>Adverbs of frequency</b> (<i>always, usually, often, sometimes, never</i>) usually come before the main verb but after the verb <i>be</i>: <i>I <span class="hv">often</span> work from home. She is <span class="hv">usually</span> very busy.</i></p><div class="ccq" id="cc6"></div></div>
+
+<h3 style="margin-top:34px">Complete the rules</h3><p class="help">Choose the correct answer. It turns green if you are right and red if you are not.</p><div id="rr"></div>
+<div class="actions"><button style="background:var(--ink);color:var(--on)" data-go="prac">Go to practice →</button></div></section>
+
+<section class="panel" id="prac" hidden><div class="sectionhead"><h2>Practice</h2><span class="badge" id="total">Score: 0 / 0</span></div>
+<p class="help" style="margin-top:12px">In the multiple-choice and correction exercises, only answers that are correct on the first try score a point.</p>
+<h3 style="margin-top:20px">A · Make the adverb</h3><p class="help">Type the adverb. Press Enter or tap outside the box to check.</p><div id="exA"></div>
+<h3 style="margin-top:28px">B · Choose an adjective or an adverb</h3><div id="exB"></div>
+<h3 style="margin-top:28px">C · Find and correct the mistake</h3><p class="help">Select the word or words that need correcting, then click “Check my choice”. If the sentence is already correct, click “No mistake”.</p><div id="exC"></div>
+<h3 style="margin-top:28px">D · Odd one out</h3><p class="help">Three of the words belong together. Choose the word that does not belong.</p><div id="exD"></div>
+<h3 style="margin-top:28px">E · Adjective, adverb or both?</h3><p class="help">Tap a word, then tap the group where it belongs. Tap a word in a group to move it back. This activity focuses on standard usage.</p>
+<div class="tray" id="stray"></div><div class="zones" id="zones"></div>
+<div class="actions"><button id="sChk">Check</button><button id="sRes">Reset</button><span class="score" id="sOut"></span></div><p class="help" id="sNote"></p>
+<h3 style="margin-top:28px">F · Choose the right word</h3><p class="help">Each pair of words has different meanings. Think about the meaning of the sentence.</p><div id="exF"></div>
+<h3 style="margin-top:28px">G · Put the words in order</h3><p class="help">Tap the words in the correct order to build a sentence. If you make a mistake, tap a word in the answer line to move it back.</p><div id="exG"></div>
+<h3 style="margin-top:28px">H · Say it with an adverb</h3><p class="help">Complete the second sentence with one word so that it has the same meaning as the first.</p><div id="exH"></div>
+<h3 style="margin-top:28px">I · Which sentences are correct?</h3><p class="help">Tick all the grammatically correct sentences. Leave the incorrect ones unticked, then click “Check”.</p><div class="tick" id="exI"></div><div class="actions"><button id="chkI">Check</button></div>
+<h3 style="margin-top:28px">J · Complete the message</h3><p class="help">Complete the message using the words in the word bank. Use each word once. There is one extra word.</p><div class="bank" id="bank"></div><div class="email" id="exJ"></div>
+<div class="actions"><button id="chkJ">Check message</button><button id="resetAll">Start again</button></div><p class="help" id="jnote"></p>
+<details class="t"><summary>K · Listen and write</summary><p>Click “Play” to listen to the sentence. Type exactly what you hear. You can listen again as many times as you need.</p><p class="help" id="enote"></p><div id="exK"></div></details></section>
+
+<section class="panel" id="speak" hidden><div class="sectionhead"><h2>Speaking</h2><span class="badge">Alone or with a partner</span></div>
+<h3 style="margin-top:20px">Task 1 · Describe it</h3>
+<p>Say each frame aloud and change the words so they are true for you. Use <span class="ha">adjectives</span> after linking verbs and <span class="hv">adverbs</span> after action verbs.</p>
+<div class="frames"><div><h3>Describe a place you know</h3><p>It looks <span class="ha">…</span> and it feels <span class="ha">…</span>.</p><p>It is a <span class="ha">…</span> <span class="ha">…</span> <span class="ha">…</span> building.</p><p>People usually walk <span class="hv">…</span> through it.</p></div>
+<div><h3>Describe someone you admire</h3><p class="help">What is this person like? How do they speak and behave?</p><p>She seems <span class="ha">…</span> and she sounds <span class="ha">…</span>.</p><p>She speaks <span class="hv">…</span> and works <span class="hv">…</span>.</p><p>She has been very busy <span class="hv">lately</span>.</p></div></div>
+<div class="question"><p class="q">Answer these questions in full sentences</p><ol><li>What is one habit you try to follow every day? How do you feel when it goes wrong?</li><li>How does your favourite dish taste and smell? Describe it in detail.</li><li>Choose an object you own. Describe it with at least three fact adjectives in the correct order.</li><li>What have you been doing lately? Do you work hard, or do you take it easy?</li><li>Describe a journey you often make. Say where, how and when you travel.</li></ol></div>
+<h3 style="margin-top:28px">Task 2 · Say it this way</h3>
+<p>Press the button for a sentence and a manner. Read the sentence aloud using the manner shown. Try to make your tone of voice match the adverb. If you are with a partner, hide the card and let them guess the adverb.</p>
+<div class="advcard"><p class="big" id="advw">angrily</p><p id="advs">Could you pass me the salt, please?</p><p class="help" style="color:inherit;opacity:.75">Afterwards, say: “I said it …”. Then describe how you <b>looked</b> and <b>sounded</b>.</p></div>
+<div class="actions"><button id="advbtn">New card</button></div>
+<details class="t"><summary>Task 3 · Topic talk (2 minutes)</summary>
+<p>Choose two topics. Talk about each topic for two minutes. Record yourself on your phone, or ask a partner to listen and ask one question.</p><div class="topics" id="topics"></div><p class="help" id="tcount">Choose 2 topics</p><div id="tcards"></div>
+<div class="tc"><h3>Aim to use</h3><ul><li>at least three adjectives after linking verbs (<i>It seems quiet</i>)</li><li>at least three adverbs of manner to describe actions (<i>I work carefully</i>)</li><li>one noun phrase with three fact adjectives in order</li></ul></div>
+<div class="actions"><button style="background:var(--ink);color:var(--on)" id="tBtn">Start 2-minute turn</button><button id="tRes">Reset timer</button><span class="timer" role="timer" id="clock">2:00</span></div><p class="score" id="tStat" role="status"></p></details>
+<h3 style="margin-top:28px">Self-check</h3><div class="check"><label><input type="checkbox"> I used an adjective, not an adverb, after <i>seem, look, taste, sound, feel</i> or <i>get</i></label><label><input type="checkbox"> I used well, not good, after an action verb</label><label><input type="checkbox"> I put three fact adjectives in the correct order</label><label><input type="checkbox"> I used the usual manner – place – time order where appropriate</label></div></section>
+
+<section class="panel" id="home" hidden><div class="sectionhead"><h2>Extra practice</h2><span class="badge" id="hbadge">Score: 0 / 0</span></div>
+<h3 style="margin-top:20px">1 · Choose the correct word</h3><div id="h1"></div>
+<h3 style="margin-top:28px">2 · Which sentence is correct?</h3><div id="h2"></div>
+<h3 style="margin-top:28px">3 · Put the words in order</h3><p class="help">Tap the words in the correct order to build a sentence. If you make a mistake, tap a word in the answer line to move it back.</p><div id="h3"></div>
+<h3 style="margin-top:28px">4 · Write a review</h3>
+<p>Write an 80–120-word review of a restaurant, place or product you know well. Describe what it is like, what you liked or disliked, and whether you would recommend it. Tick the boxes when your text includes everything.</p><p class="help">Model: I visited a lovely small Italian restaurant with a beautiful old wooden interior.</p>
+<div class="check"><label><input type="checkbox"> 3 linking verbs with adjectives (<i>looks, tastes, feels</i>)</label><label><input type="checkbox"> At least three adverbs of manner ending in -ly (e.g. carefully, politely, confidently)</label><label><input type="checkbox"> 1 noun phrase with three fact adjectives in order</label><label><input type="checkbox"> 1 word from the pairs: hard/hardly, near/nearly, late/lately, high/highly, free/freely</label><label><input type="checkbox"> I checked the spelling of my adverbs</label></div>
+<textarea id="hw" aria-label="Your review" placeholder="The café looks small and cosy, and the coffee tastes fantastic. …"></textarea><div class="actions"><button id="wc">Count words in my review</button><span id="wcout" class="score"></span></div></section>
+<footer>© Kateryna Tomko · Adjectives and adverbs</footer></main>
+
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const sum=o=>Object.values(o).reduce((a,b)=>a+b,0);
+const tabs=$$("nav button");
+function show(t){tabs.forEach(b=>b.classList.toggle("active",b.dataset.tab===t));$$(".panel").forEach(p=>p.hidden=p.id!==t);scrollTo(0,0)}
+tabs.forEach(b=>b.onclick=()=>show(b.dataset.tab));$$("[data-go]").forEach(b=>b.onclick=()=>show(b.dataset.go));
+const mk=sel=>({s:{},m:{},reset(){this.s={};this.m={};this.upd()},upd(){$(sel).textContent="Score: "+sum(this.s)+" / "+sum(this.m)}});
+const P=mk("#total"),X=mk("#hbadge");
+const nm=s=>s.toLowerCase().replace(/[\u2019']/g,"").replace(/[^a-z0-9 ]/g," ").replace(/\s+/g," ").trim();
+function shuf(a,seed){a=[...a];let s=seed;for(let i=a.length-1;i>0;i--){s=(s*9301+49297)%233280;const j=Math.floor(s/233280*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+const bl=s=>s.replace("___","<span class='blank'></span>");
+
+/* multiple choice (S optional) */
+function quiz(el,items,S,key){items.forEach((d,i)=>{if(S)S.m[key+i]=1;const q=document.createElement("div");q.className="question";q.innerHTML=`<p class="q">${i+1}. ${bl(d[0])}</p><div class="options"></div><div class="why" aria-live="polite"></div>`;const o=q.querySelector(".options");let tries=0;
+d[1].forEach((t,j)=>{const b=document.createElement("button");b.className="option";b.innerHTML=t;b.onclick=()=>{if(q.dataset.done||b.classList.contains("bad"))return;const ok=j===d[2],w=q.querySelector(".why");tries++;
+if(ok){q.dataset.done=1;b.classList.add("good");w.innerHTML="✓ Correct. "+d[3]}else{b.classList.add("bad");w.textContent="✗ Not quite. Try again."}
+if(S){S.s[key+i]=(ok&&tries===1)?1:0;S.upd()}};o.appendChild(b)});el.appendChild(q)})}
+/* dropdown gap fill */
+function gaps(el,items,S,key){items.forEach((d,i)=>{if(S)S.m[key+i]=1;const r=document.createElement("div");r.className="rr";
+r.innerHTML=`${i+1}. ${d[0].replace("___",`<select aria-label="Answer ${i+1}"><option value="">…</option>${d[1].map((o,j)=>`<option value="${j}">${o}</option>`).join("")}</select>`)}<span class="ex"></span>`;
+const sl=r.querySelector("select"),ex=r.querySelector(".ex");sl.onchange=()=>{if(sl.value===""){sl.className="";ex.textContent="";return}const ok=+sl.value===d[2];sl.className=ok?"good":"bad";ex.innerHTML=ok?"✓ "+(d[3]||""):"Try again.";if(S){S.s[key+i]=ok?1:0;S.upd()}};el.appendChild(r)})}
+/* tap-to-order */
+function orders(el,list,S,key,seed){el.innerHTML="";list.forEach((t,i)=>{S.m[key+i]=1;let m=shuf(t.split(" "),seed+i*7);if(m.join(" ")===t)m.reverse();
+const d=document.createElement("div");d.className="question";d.dataset.t=t;d.innerHTML=`<div class="ans" aria-label="Your sentence"></div><div class="tray" style="margin:0"></div><div class="why"></div>`;const a=d.querySelector(".ans"),tr=d.querySelector(".tray");
+m.forEach(x=>{const b=document.createElement("button");b.className="chip";b.textContent=x;b.onclick=()=>{(b.parentNode===tr?a:tr).appendChild(b)};tr.appendChild(b)});el.appendChild(d)});
+const act=document.createElement("div");act.className="actions";act.innerHTML="<button>Check sentences</button>";act.firstChild.onclick=()=>{el.querySelectorAll(".question").forEach((d,i)=>{const a=d.querySelector(".ans"),s=[...a.children].map(c=>c.textContent).join(" "),ok=s===d.dataset.t;a.className="ans "+(ok?"good":"bad");d.querySelector(".why").textContent=ok?"✓ Correct.":"✗ Try again.";S.s[key+i]=ok?1:0});S.upd()};el.appendChild(act);S.upd()}
+
+/* ===== reference: CCQs ===== */
+const CC={
+1:[["In “The soup tastes wonderful”, are we describing the soup or the action of tasting it?",["the soup","the action of tasting it"],0,"It tells us what the soup is like. <i>Taste</i> is a linking verb here."],
+["“She tasted the soup carefully.” Is <i>tasted</i> a state or an action here?",["a state","an action"],1,"She did something, so we use an adverb: <i>carefully</i>."],
+["Can we say “He seems nervously”?",["Yes","No"],1,"<i>Seem</i> is a linking verb, so we need an adjective: <i>He seems nervous</i>."],
+["Which sentence describes what the engine is like?",["The engine sounds loud.","The engine sounds loudly."],0,"After <i>sound</i> we use an adjective."]],
+2:[["What is the adverb of <i>reliable</i>?",["reliablely","reliably"],1,"Adjectives ending in <i>-le</i> drop the final <i>-e</i> and add <i>-y</i>."],
+["What is the adverb of <i>noisy</i>?",["noisyly","noisily"],1,"Consonant + <i>y</i>: drop the <i>-y</i> and take <i>-ily</i>."],
+["What is the adverb of <i>dramatic</i>?",["dramaticly","dramatically"],1,"Adjectives ending in <i>-ic</i> usually add <i>-ally</i>."],
+["Which word is the exception to the <i>-ic</i> rule?",["drastic","public","fantastic"],1,"<i>Publicly</i> takes only <i>-ly</i>."],
+["How many consecutive letters “l” are there at the end of “beautifully”?",["one","two"],1,"<i>Beautiful</i> ends in <i>-l</i> and we add <i>-ly</i>: <i>beautiful + ly = beautifully</i>."]],
+3:[["“The actors performed well.” Is <i>well</i> an adjective or an adverb here?",["adjective","adverb"],1,"It describes the verb <i>performed</i>, so it is an adverb."],["In “I don’t feel well today”, is <i>well</i> an adjective or an adverb?",["adjective","adverb"],0,"Here <i>well</i> means healthy, so it is an adjective."],
+["What is the adverb of <i>fast</i>?",["fastly","fast"],1,"<i>Fast</i> has the same form as an adjective and as an adverb."],
+["He is a good dancer. He dances ___.",["good","well"],1,"The adverb of <i>good</i> is <i>well</i>."],
+["Can <i>late</i> be both an adjective and an adverb?",["Yes","No"],0,"<i>a late train</i> (adjective) · <i>arrived late</i> (adverb)."]],
+4:[["If I can hardly lift the box, can I lift it easily?",["Yes","No"],1,"<i>Hardly</i> means almost not, so lifting the box is very difficult."],
+["“The glass is nearly full.” Is the glass completely full?",["Yes","No"],1,"<i>Nearly</i> means almost."],
+["Which sentence talks about the recent past?",["I haven't seen him lately.","He arrived late."],0,"<i>Lately</i> means recently."],
+["“The report is highly detailed.” What does <i>highly</i> mean here?",["at a high level","very"],1,"<i>Highly</i> means very, or to a great degree."],
+["“The museum is free on Sundays.” Do you pay to go in?",["Yes","No"],1,"<i>Free</i> means without having to pay."]],
+5:[["Which noun phrase is correct?",["a wooden old table","an old wooden table"],1,"Age comes before material."],
+["Which comes first in the list of fact adjectives?",["size","colour"],0,"Size · age · shape · colour · origin · material."],
+["In “a large new rectangular white Turkish cotton towel”, which word shows origin?",["Turkish","cotton"],0,"<i>Cotton</i> is the material."],
+["Where does an opinion adjective such as <i>lovely</i> usually go?",["before the fact adjectives","after the material"],0,"<i>a beautiful old Italian house</i>"]],
+6:[["“She sang beautifully at the festival last night.” Which part is the manner?",["beautifully","at the festival","last night"],0,"Manner answers <i>How?</i>"],
+["In the usual order, which adverb comes last?",["manner","place","time"],2,"Manner – place – time."],
+["Is <i>drove</i> a verb of movement?",["Yes","No"],0,"With many verbs of movement the order often changes: place – manner – time."],
+["With <i>go, come</i> and <i>leave</i>, which comes first?",["place","manner"],0,"<i>She went <b>home</b> by taxi last night.</i>"]]};
+Object.entries(CC).forEach(([k,v])=>{const el=$("#cc"+k);el.innerHTML="<h3>Check your understanding</h3>";quiz(el,v,null)});
+gaps($("#rr"),[["When <i>seem, taste</i> and <i>become</i> are used as linking verbs, we use an ___ after them.",["adjective","adverb"],0,"Your idea seems sensible."],["We use an ___ to describe an action.",["adjective","adverb"],1,"She answered calmly."],["Adjectives ending in <i>-ic</i> usually add ___.",["-ly","-ally"],1,"dramatic → dramatically"],["The adverb of <i>good</i> is ___.",["well","goodly"],0,"She sings well."],["<i>Hardly</i> means ___.",["with effort","scarcely"],1,"I can hardly see."],["In a list of fact adjectives, size comes ___ colour.",["before","after"],0,"a large white towel"],["With many verbs of movement such as <i>go</i> and <i>leave</i>, the order is often ___.",["manner – place – time","place – manner – time"],1,"We drove home slowly yesterday."]],null);
+
+/* ===== practice ===== */
+const AD=[["gentle","gently","-le: drop the -e, take -y"],["noisy","noisily","consonant + y: -ily"],["dramatic","dramatically","-ic: usually -ally"],["reliable","reliably","-le: drop the -e, take -y"],["public","publicly","the exception to the -ic rule"],["accidental","accidentally","-l: add -ly"],["steady","steadily","consonant + y: -ily"],["good","well","irregular"],["fast","fast","same word"],["real","really","-l: add -ly"]];
+function buildA(){const el=$("#exA");el.innerHTML="";AD.forEach((c,i)=>{P.m["A"+i]=1;const r=document.createElement("div");r.className="row";r.innerHTML=`<span><b>${c[0]}</b> →</span><input type="text" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Adverb of ${c[0]}"><span class="help"></span>`;const inp=r.querySelector("input"),h=r.querySelector(".help");
+const chk=()=>{const ok=inp.value.trim().toLowerCase()===c[1];inp.className=ok?"good":"bad";h.textContent=ok?"✓ "+c[2]:"Hint: "+c[2];P.s["A"+i]=ok?1:0;P.upd()};inp.onchange=chk;inp.onkeydown=e=>{if(e.key==="Enter")chk()};el.appendChild(r)})}
+const B=[["The new software seems ___ to me.",["reliable","reliably"],0,"<i>Seem</i> is a linking verb: adjective."],["She explained the process ___.",["clear","clearly"],1,"<i>Explained</i> is an action: adverb."],["After the long flight, they all felt ___.",["terrible","terribly"],0,"<i>Felt</i> describes how they were: adjective."],["The audience listened ___ to the speech.",["attentive","attentively"],1,"<i>Listened</i> is an action: adverb."],["Your voice sounds ___ on the recording.",["strange","strangely"],0,"<i>Sounds</i> is a linking verb: adjective."],["The weather got ___ after lunch.",["cold","coldly"],0,"<i>Got</i> shows a change: adjective."],["He looked ___ at the stranger.",["suspicious","suspiciously"],1,"<i>Looked at</i> is an action: adverb."],["This cake tastes ___.",["wonderful","wonderfully"],0,"<i>Tastes</i> is a linking verb: adjective."]];
+const CM=[["She drives very careful in the city.",[3],"carefully","<i>Drives</i> is an action: adverb."],["Your idea sounds really interesting.",[],"","There is no mistake. <i>Sounds</i> takes an adjective and <i>really</i> describes it."],["He has been working hardly all week.",[4],"hard","<i>Hardly</i> means almost not. Here, we need <i>hard</i>, which means with effort."],["They spoke polite to the guests.",[2],"politely","<i>Spoke</i> is an action: adverb."],["A wooden old chair stood near the window.",[1,2],"old wooden","Age comes before material."],["The soup tastes deliciously.",[3],"delicious","<i>Tastes</i> is a linking verb: adjective."],["We went by train home last night.",[2,3,4],"home by train","With a verb of movement, the destination (<i>home</i>) comes before the means of travel (<i>by train</i>): place – manner – time."],["I haven't seen Marta late, so I am worried.",[4],"lately","<i>Lately</i> means recently."]];
+function buildC(){const el=$("#exC");el.innerHTML="";CM.forEach((d,i)=>{const k="C"+i;P.m[k]=1;const q=document.createElement("div");q.className="question";
+q.innerHTML=`<p class="q">${i+1}.</p><div class="sent options"></div><div class="actions" style="margin:12px 0 0"><button class="c1">Check my choice</button><button class="c0">No mistake</button></div><div class="actions fix" hidden style="margin:12px 0 0"><label>Write the correct word or words: <input type="text" autocomplete="off" autocapitalize="off" spellcheck="false"></label><button class="c2">Check</button></div><div class="why" aria-live="polite"></div>`;
+const sent=q.querySelector(".sent"),why=q.querySelector(".why"),fix=q.querySelector(".fix"),inp=fix.querySelector("input");
+d[0].split(" ").forEach((w,j)=>{const b=document.createElement("button");b.className="chip";b.textContent=w;b.dataset.j=j;b.onclick=()=>{if(q.dataset.done)return;b.classList.toggle("sel")};sent.appendChild(b)});
+const win=()=>{q.dataset.done=1;P.s[k]=1;P.upd();why.innerHTML="✓ Correct. "+d[3]};
+q.querySelector(".c0").onclick=()=>{if(q.dataset.done)return;if(!d[1].length)win();else why.textContent="✗ There is a mistake in this sentence. Tap the wrong word or words."};
+q.querySelector(".c1").onclick=()=>{if(q.dataset.done)return;const s=[...sent.querySelectorAll(".sel")].map(b=>+b.dataset.j).sort().join(",");if(!d[1].length){why.textContent="✗ This sentence is correct. Tap “No mistake”.";return}if(!s){why.textContent="Tap the wrong word or words first.";return}
+if(s===d[1].join(",")){why.textContent="✓ You found it. Now write the correct word or words.";fix.hidden=false;inp.focus()}else why.textContent="✗ Not that one. Look again."};
+let hinted=0;const c2=()=>{if(q.dataset.done)return;if(nm(inp.value)===nm(d[2])){inp.className="good";q.dataset.done=1;P.s[k]=hinted?0:1;P.upd();why.innerHTML="✓ Correct. "+d[3]}else{inp.className="bad";hinted=1;why.innerHTML="✗ Not quite. Hint: the correct form is “"+d[2]+"”. Type it to finish."}};q.querySelector(".c2").onclick=c2;inp.onkeydown=e=>{if(e.key==="Enter")c2()};
+el.appendChild(q)})}
+const D=[["Which word does not belong?",["quickly","softly","friendly","carefully"],2,"<i>Friendly</i> is an adjective. The others are adverbs."],["Which word does not belong?",["fast","hard","late","hardly"],3,"<i>Hardly</i> is only an adverb. <i>Fast</i>, <i>hard</i> and <i>late</i> can all be used as both adjectives and adverbs without changing their form."],["Which verb does not take an adjective after it?",["seem","taste","appear","notice"],3,"<i>Notice</i> is an action verb. The others are linking verbs."],["Which adverb is formed differently?",["heavily","easily","happily","gently"],3,"<i>Gently</i> comes from <i>-le</i>. The others come from consonant + <i>y</i>."],["Which adverb is an exception?",["tragically","drastically","publicly","basically"],2,"<i>Publicly</i> is formed by adding <i>-ly</i> to <i>public</i>. The other adjectives follow the usual <i>-ic → -ically</i> pattern."],["Which word is not a colour?",["green","red","round","blue"],2,"<i>Round</i> is a shape."],["Which word does not describe age?",["ancient","modern","antique","rectangular"],3,"<i>Rectangular</i> describes shape."]];
+const SW=[["gentle",0],["friendly",0],["lovely",0],["good",0],["real",0],["gently",1],["hardly",1],["reliably",1],["well",2],["really",1],["lately",1],["fast",2],["hard",2],["early",2],["late",2]];
+const ZN=[["Adjective only","a"],["Adverb only","v"],["Both (same form)","b"]];let pick=null;
+function buildE(){$("#stray").innerHTML="";$("#zones").innerHTML="";$("#sOut").textContent="";$("#sNote").textContent="";pick=null;
+shuf(SW,5).forEach(w=>{const b=document.createElement("button");b.className="chip";b.textContent=w[0];b.dataset.t=w[1];b.onclick=()=>chipClick(b);$("#stray").appendChild(b)});
+ZN.forEach((z,i)=>{const d=document.createElement("div");d.className="zone "+z[1];d.innerHTML=`<h3>${z[0]}</h3><div class="ans" style="border:0;padding:0"></div>`;d.dataset.i=i;d.onclick=e=>{if(e.target.closest(".chip"))return;if(pick){d.querySelector(".ans").appendChild(pick);pick.classList.remove("sel");pick=null}};$("#zones").appendChild(d)});P.m.E=SW.length}
+function chipClick(b){b.classList.remove("good","bad");if(b.closest(".zone")){$("#stray").appendChild(b);return}if(pick&&pick!==b)pick.classList.remove("sel");pick=pick===b?null:b;b.classList.toggle("sel",pick===b)}
+$("#sChk").onclick=()=>{const left=$$("#stray .chip").length;if(left){$("#sOut").textContent="You have sorted "+(SW.length-left)+" of "+SW.length+" words. Place the remaining words before checking your final score.";return}let n=0;$$(".zone").forEach(z=>z.querySelectorAll(".chip").forEach(c=>{const ok=c.dataset.t==z.dataset.i;if(ok)n++;c.classList.remove("good","bad");c.classList.add(ok?"good":"bad")}));P.s.E=n;P.upd();$("#sOut").textContent=n+" / "+SW.length+" correct"+(n<SW.length?" (red words are in the wrong group)":" ✓");$("#sNote").innerHTML="<b>Well</b> can be an adverb (“She sings well”) or an adjective meaning healthy (“I don’t feel well”)."};
+$("#sRes").onclick=()=>{delete P.s.E;buildE();P.upd()};
+const F=[["I can ___ hear you because the connection is terrible.",["hard","hardly"],1,"<i>Hardly</i> = almost not."],["The team worked ___ to meet the deadline.",["hard","hardly"],0,"<i>Hard</i> = with effort."],["The tank is ___ empty, so we should stop for fuel.",["near","nearly"],1,"<i>Nearly</i> = almost."],["Our hotel is quite ___ the beach.",["near","nearly"],0,"<i>Near</i> = close."],["We haven't had many visitors ___.",["late","lately"],1,"<i>Lately</i> = recently."],["The balloon rose ___ above the trees.",["high","highly"],0,"<i>High</i> = at a high level."],["She is a ___ skilled negotiator.",["high","highly"],1,"<i>Highly</i> = very."],["Visitors under twelve go in ___.",["free","freely"],0,"<i>Free</i> = without charge."]];
+const G=["He bought a large old wooden table.","She lives in a tiny modern white Danish house.","They sell a long new black Italian leather coat.","She presented the results confidently in the boardroom this morning.","We drove home carefully after midnight."];
+const H=[["Her explanation was clear.","She explained things ___.","clearly"],["He is a good dancer.","He dances ___.","well"],["It was a sudden decision.","They decided ___.","suddenly"],["His answers are always honest.","He always answers ___.","honestly"],["She is a hard worker.","She works ___.","hard"],["They gave a polite reply.","They replied ___.","politely"]];
+function buildH(){const el=$("#exH");el.innerHTML="";H.forEach((d,i)=>{P.m["H"+i]=1;const r=document.createElement("div");r.className="rr";r.innerHTML=`${i+1}. ${d[0]}<br>${d[1].replace("___",`<input type="text" size="12" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Answer ${i+1}">`)}<span class="ex"></span>`;const inp=r.querySelector("input");
+const chk=()=>{const ok=inp.value.trim().toLowerCase()===d[2];inp.className=ok?"good":"bad";r.querySelector(".ex").textContent=ok?"✓ Correct.":"Not quite. Which adverb matches the adjective?";P.s["H"+i]=ok?1:0;P.upd()};inp.onchange=chk;inp.onkeydown=e=>{if(e.key==="Enter")chk()};el.appendChild(r)})}
+const TI=[["The coffee smells wonderful.",true,"<i>Smells</i> is a linking verb followed by an adjective.","wonderful"],["He answered the question calmly.",true,"<i>Answered</i> is an action: adverb.","calmly"],["She plays the violin good.",false,"We need <i>well</i>: She plays the violin well.","good"],["She bought a brown leather bag.",true,"Colour comes before material.","brown leather"],["They are working very hardly.",false,"We need <i>hard</i>: They are working very hard.","hardly"],["The children seemed quietly during the film.",false,"<i>Seemed</i> is a linking verb followed by an adjective: The children seemed quiet during the film.","quietly"],["The new rule seems pretty unfair.",true,"<i>Seems</i> + adjective, with <i>pretty</i> meaning fairly.","pretty unfair"],["I have been feeling tired lately.",true,"<i>Feeling</i> + adjective; <i>lately</i> = recently.","tired"]];
+function buildI(){const el=$("#exI");el.innerHTML="";TI.forEach((d,i)=>{P.m["I"+i]=1;const l=document.createElement("label");l.innerHTML=`<input type="checkbox"> <span class="stx">${d[0]}</span><span class="ex"></span>`;el.appendChild(l)})}
+$("#chkI").onclick=()=>{$$("#exI label").forEach((l,i)=>{const d=TI[i],ok=l.querySelector("input").checked===d[1];l.className=ok?"good":"bad";l.querySelector(".stx").innerHTML=d[0].replace(d[3],`<span class="hlw">${d[3]}</span>`);l.querySelector(".ex").innerHTML=(ok?"✓ ":"✗ ")+d[2];P.s["I"+i]=ok?1:0});P.upd()};
+const W=["fine","highly","carefully","hardly","late","large","hard"],srt=[...W,"lately"].sort();
+function buildJ(){$("#bank").innerHTML=srt.map(w=>`<span>${w}</span>`).join("");const opt="<option value=''>…</option>"+srt.map(w=>`<option>${w}</option>`).join("");const g=n=>`<select data-a="${W[n]}" aria-label="Gap ${n+1}">${opt}</select>`;
+$("#exJ").innerHTML=`Hi Jonas,<br>Thanks for the update. The new schedule looks ${g(0)} to me, and I think it is ${g(1)} practical. Please check the figures ${g(2)} before the meeting, because we have ${g(3)} had time to review them. If you arrive ${g(4)}, come straight to the ${g(5)} conference room on the second floor. I have been working ${g(6)} on the report all week.<br>Speak soon,<br>Ria`;$("#jnote").textContent="";P.m.J=7}
+$("#chkJ").onclick=()=>{let n=0;$$("#exJ select").forEach(s=>{const ok=s.value===s.dataset.a;if(ok)n++;s.className=s.value?(ok?"good":"bad"):""});P.s.J=n;$("#jnote").textContent=n+" / 7 correct";P.upd()};
+/* dictation */
+const ES=["The new software looks surprisingly simple.","She spoke confidently to the board this morning.","We hardly ever arrive late.","He bought a small old wooden boat.","The soup tastes absolutely wonderful."];
+const tts="speechSynthesis" in window;let vc=null;
+function pickVoice(){const all=speechSynthesis.getVoices(),gb=all.filter(x=>/en[-_]GB/i.test(x.lang)),en=all.filter(x=>/^en/i.test(x.lang)),pool=gb.length?gb:en;vc=pool.find(x=>/daniel|george|oliver|ryan|\bmale\b/i.test(x.name))||pool[0]||null}
+if(tts){pickVoice();speechSynthesis.onvoiceschanged=pickVoice}else $("#enote").textContent="Your browser doesn’t support text-to-speech. Try opening this lesson in another browser to use the listening activity.";
+function say(t,r){if(!tts)return;speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang="en-GB";if(vc)u.voice=vc;u.rate=r;speechSynthesis.speak(u)}
+function buildK(){const el=$("#exK");el.innerHTML="";ES.forEach((t,i)=>{P.m["K"+i]=1;const d=document.createElement("div");d.className="question";d.innerHTML=`<p class="q">${i+1}.</p><div class="actions" style="margin:0 0 10px"><button class="pl">▶ Play</button><button class="sl">▶ Play slowly</button></div><input type="text" style="width:100%" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Sentence ${i+1}"><div class="actions" style="margin:10px 0 0"><button class="ck">Check</button></div><div class="why" aria-live="polite"></div>`;
+const inp=d.querySelector("input"),w=d.querySelector(".why");d.querySelector(".pl").onclick=()=>say(t,.9);d.querySelector(".sl").onclick=()=>say(t,.65);
+d.querySelector(".ck").onclick=()=>{const ok=nm(inp.value)===nm(t);inp.className=ok?"good":"bad";w.textContent=ok?"✓ Correct!":"✗ Not quite. Listen again, or see: "+t;P.s["K"+i]=ok?1:0;P.upd()};el.appendChild(d)})}
+function buildPractice(){P.reset();buildA();quiz((()=>{const e=$("#exB");e.innerHTML="";return e})(),B,P,"B");buildC();quiz((()=>{const e=$("#exD");e.innerHTML="";return e})(),D,P,"D");buildE();gaps((()=>{const e=$("#exF");e.innerHTML="";return e})(),F,P,"F");orders($("#exG"),G,P,"G",11);buildH();buildI();buildJ();buildK();P.upd()}
+$("#resetAll").onclick=buildPractice;buildPractice();
+
+/* ===== speaking ===== */
+const SENT=["Could you pass me the salt, please?","The train has been delayed again.","I think we should start now.","Where did you put my keys?","Your presentation begins in five minutes.","I have finished the report."];
+const ADV=["angrily","nervously","politely","sleepily","enthusiastically","suspiciously","calmly","impatiently","sadly","proudly"];
+$("#advbtn").onclick=()=>{$("#advw").textContent=ADV[Math.floor(Math.random()*ADV.length)];$("#advs").textContent=SENT[Math.floor(Math.random()*SENT.length)]};
+const TP=[["A place I know well","Describe the place. What does it look, sound and smell like? What do you usually do there?","quiet, crowded, familiar · slowly, often"],["A meal I remember","What did it taste like? Who made it? How did you eat it?","delicious, rich, spicy · greedily, happily"],["A skill I am improving","What are you learning? How hard do you practise? How well do you do it now?","difficult, useful · hard, steadily, well"],["A difficult journey","Where did you go? How did you travel? What went wrong?","long, tiring, delayed · slowly, late, early"],["An object I would never throw away","Describe it with three fact adjectives. Why is it important?","small, old, round, wooden, precious"],["A noisy day","When did you last spend a day somewhere noisy? How did it affect you? How did you cope?","loud, stressful, tired · calmly, quickly"]];
+let chosen=[];
+TP.forEach((t,i)=>{const b=document.createElement("button");b.className="topic";b.textContent=t[0];b.onclick=()=>{const k=chosen.indexOf(i);if(k>-1)chosen.splice(k,1);else{chosen.push(i);if(chosen.length>2)chosen.shift()}
+$$(".topic").forEach((x,j)=>x.classList.toggle("selected",chosen.includes(j)));$("#tcount").textContent=chosen.length<2?"Choose "+(2-chosen.length)+" more topic"+(chosen.length===1?"":"s"):"Great! Talk about each topic.";
+$("#tcards").innerHTML=chosen.map(j=>`<div class="tc"><h3>${TP[j][0]}</h3><p>${TP[j][1]}</p><p class="help">Useful words: ${TP[j][2]}</p></div>`).join("")};$("#topics").appendChild(b)});
+let sec=120,tick=null;const paint=()=>$("#clock").textContent=Math.floor(sec/60)+":"+String(sec%60).padStart(2,"0");
+function tReset(){clearInterval(tick);tick=null;sec=120;paint();$("#tBtn").textContent="Start 2-minute turn";$("#tStat").textContent=""}
+$("#tRes").onclick=tReset;$("#tBtn").onclick=()=>{if(tick){clearInterval(tick);tick=null;$("#tBtn").textContent="Resume timer";$("#tStat").textContent="Timer paused. Select “Resume timer” when you’re ready.";return}if(!sec)sec=120;$("#tStat").textContent="";$("#tBtn").textContent="Pause timer";tick=setInterval(()=>{sec--;paint();if(!sec){clearInterval(tick);tick=null;$("#tBtn").textContent="Start again";$("#tStat").textContent="Time! Now listen to your recording, or swap roles and ask one follow-up question."}},1000)};
+
+/* ===== extra practice ===== */
+gaps($("#h1"),[["The curry smells ___.",["amazing","amazingly"],0,"<i>Smells</i> + adjective."],["The guide answered our questions ___.",["patient","patiently"],1,"Action verb + adverb."],["She has become very ___ at chess.",["good","well"],0,"<i>Become</i> + adjective."],["I can ___ believe it is already December.",["hard","hardly"],1,"<i>Hardly</i> = almost not."],["The music was so quiet that I could ___ hear it.",["hard","hardly"],1,"<i>Hardly</i> = almost not."],["She listened ___, but the music was still too quiet.",["hard","hardly"],0,"<i>Hard</i> = with effort."],["The shop opens ___ on Saturdays.",["early","lately"],0,"<i>Early</i> = before the usual time."],["The new phone is ___ recommended by reviewers.",["high","highly"],1,"<i>Highly</i> = very."]],X,"x1");
+quiz($("#h2"),[["Choose the correct sentence.",["The students listened careful.","The students listened carefully."],1,"Action verb: adverb."],["Choose the correct sentence.",["She seems unusually quiet today.","She seems unusually quietly today."],0,"<i>Seems</i> + adjective."],["Choose the correct sentence.",["a round small blue plate","a small round blue plate"],1,"Size · shape · colour."],["Choose the correct sentence.",["We drove carefully home.","We drove home carefully."],1,"With this movement verb, the destination often comes before the means of travel or manner: <i>We drove home carefully.</i>"],["Choose the correct sentence.",["They worked hardly all night.","They worked hard all night."],1,"<i>Hard</i> = with effort."]],X,"x2");
+orders($("#h3"),["They walked to the park quietly every morning.","I bought a big old red Turkish carpet.","The engineer explained the plan clearly in the meeting yesterday.","Her new neighbours seem extremely friendly."],X,"x3",23);
+$("#wc").onclick=()=>{const n=($("#hw").value.trim().match(/\S+/g)||[]).length;$("#wcout").textContent=n+" words"};
+X.upd();
+</script>
+</body></html>
